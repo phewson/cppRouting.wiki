@@ -17,7 +17,6 @@ The R code is linted by a github action, c++ code has some static checking.
 
 ## R CMD check
 
-Similarly:
 1. Use a github action to checkout the code: actions/checkout@v2
 2. Use an R action to set up R: r-lib/actions/setup-r@v1
 3. Install ubuntu packages `libcurl4-openssl-dev` and `libgit2-dev`.
@@ -26,7 +25,6 @@ Similarly:
 
 ## Code coverage
 
-Currently, only the R code is linted by a github action.
 1. Use a github action to checkout the code: actions/checkout@v2
 2. Use an r action to set up R: r-lib/actions/setup-r@v1
 3. I need to install two ubuntu packages `libcurl4-openssl-dev` `libgit2-dev` `cppcheck` beyond what is available in the standard R setup.
